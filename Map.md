@@ -15,3 +15,9 @@ The key of a map is unique. For using an object as a key, unique means '==='.
     map.get(arr) // 1
 
 Even though the type and value of arr and [0, 1] are the same, they do not point to the same instance.
+
+-----------------------------------
+
+    [...map.values()] // [value1, value2, value3, ...]
+    [...map.keys()] // [key1, key2, key3, ...]
+    [...map.entries()] // [[key1, value1], [key2, value2], [key3, value3], ...]
