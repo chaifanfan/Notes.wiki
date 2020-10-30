@@ -23,3 +23,4 @@ Even though the type and value of arr and [0, 1] are the same, they do not point
     [...map.entries()] // [[key1, value1], [key2, value2], [key3, value3], ...]
 
     let mapAsc = new Map([...map.entries()].sort()) // Sort a map based on keys
+    let mapDesc = new Map([...map.entries()].sort((a, b) => b[1] - a[1])) // Sort a map based on values
